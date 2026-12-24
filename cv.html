@@ -6,16 +6,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Personal Portfolio</title>
+    <title>Aditya | Computer Engineer Portfolio</title>
 
     <link rel="stylesheet" href="cv.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- NAVIGATION BAR -->
+
     <nav>
-        <h2 class="logo">My Portfolio</h2>
+        <h2 class="logo">Aditya<span>.</span></h2>
 
         <ul>
             <li><a href="#home">Home</a></li>
@@ -23,12 +24,14 @@
             <li><a href="#education">Education</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
 
-    <!-- Home Section -->
+    <!-- HOME SECTION -->
+
     <section id="home" class="home">
 
         <div class="home-content">
@@ -37,28 +40,49 @@
 
             <h1>Aditya Parihat Tharu</h1>
 
-            <h2>a Computer Engineering Student</h2>
+            <h2>Computer Engineering Student</h2>
 
             <p>
-                Passionate about programming, technology, 
-                cybersecurity, software development and problem 
-                solving. Always ready to learn, explore new technologies.
+                Passionate about programming, technology,
+                cybersecurity, software development and
+                problem solving. I enjoy learning new
+                technologies and building innovative projects.
             </p>
 
-            <a href="#contact" class="btn">Contact Me</a>
+            <div class="home-buttons">
 
-            <a href="cv.pdf" download class="btn">Download CV</a>
+                <a href="#contact" class="btn">
+                    Contact Me
+                </a>
+
+                <a href="cv.pdf" download class="btn btn-outline">
+                    Download CV
+                </a>
+
+            </div>
+
+            <div class="social-links">
+
+                <a href="https://github.com/" target="_blank">GitHub</a>
+
+                <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+
+            </div>
 
         </div>
 
+
         <div class="profile">
-            <img src="photo.jpg" alt="My Profile Photo">
+
+            <img src="images/photo.jpg" alt="Aditya Profile Photo">
+
         </div>
 
     </section>
 
 
-    <!-- About Section -->
+    <!-- ABOUT SECTION -->
+
     <section id="about">
 
         <h1 class="heading">About Me</h1>
@@ -66,15 +90,20 @@
         <div class="about-content">
 
             <p>
-                I am a Computer Engineering student interested
-                in software development, app development, web
-                 technologies, data structures and algorithms, cybersecurity.
+                I am a Computer Engineering student at
+                Pulchowk Campus, Tribhuvan University.
 
-                I enjoy developing projects, solving technical
-                problems and exploring new technologies.
+                I am interested in software development,
+                application development, web technologies,
+                data structures and algorithms, and cybersecurity.
 
-                My goal is to become a skilled software engineer
-                and contribute to innovative technology in the world.
+                I enjoy developing practical projects,
+                solving technical problems and exploring
+                emerging technologies.
+
+                My goal is to become a skilled software
+                engineer and contribute to innovative
+                technology in the world.
             </p>
 
         </div>
@@ -82,7 +111,8 @@
     </section>
 
 
-    <!-- Education Section -->
+    <!-- EDUCATION SECTION -->
+
     <section id="education">
 
         <h1 class="heading">My Education</h1>
@@ -90,17 +120,28 @@
         <div class="card-container">
 
             <div class="card">
+
                 <h2>Bachelor in Computer Engineering</h2>
-                <p>Campus: Pulchowk Campus </p>
+
+                <p>Campus: Pulchowk Campus</p>
+
                 <p>University: Tribhuvan University</p>
-                <p>Status: Currently Studying in 5th semester</p>
+
+                <p>Status: Currently Studying in 5th Semester</p>
+
             </div>
 
+
             <div class="card">
+
                 <h2>Higher Secondary Education</h2>
-                <p>School: Viswa NIketan Secondary School</p>
+
+                <p>School: Viswa Niketan Secondary School</p>
+
                 <p>Faculty: Science</p>
+
                 <p>Status: Completed</p>
+
             </div>
 
         </div>
@@ -108,7 +149,8 @@
     </section>
 
 
-    <!-- Skills Section -->
+    <!-- SKILLS SECTION -->
+
     <section id="skills">
 
         <h1 class="heading">Technical Skills</h1>
@@ -116,31 +158,72 @@
         <div class="skills-container">
 
             <div class="skill">
-                <h3>HTML</h3>
-                <div class="progress">
-                    <span style="width: 85%"></span>
+
+                <div class="skill-info">
+                    <h3>HTML</h3>
+                    <span>85%</span>
                 </div>
+
+                <div class="progress">
+                    <span style="--level:85%"></span>
+                </div>
+
             </div>
 
-            <div class="skill">
-                <h3>CSS</h3>
-                <div class="progress">
-                    <span style="width: 75%"></span>
-                </div>
-            </div>
 
             <div class="skill">
-                <h3>C / C++</h3>
-                <div class="progress">
-                    <span style="width: 80%"></span>
+
+                <div class="skill-info">
+                    <h3>CSS</h3>
+                    <span>75%</span>
                 </div>
+
+                <div class="progress">
+                    <span style="--level:75%"></span>
+                </div>
+
             </div>
 
+
             <div class="skill">
-                <h3>Python</h3>
-                <div class="progress">
-                    <span style="width: 70%"></span>
+
+                <div class="skill-info">
+                    <h3>C / C++</h3>
+                    <span>80%</span>
                 </div>
+
+                <div class="progress">
+                    <span style="--level:80%"></span>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+                    <h3>Python</h3>
+                    <span>70%</span>
+                </div>
+
+                <div class="progress">
+                    <span style="--level:70%"></span>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <div class="skill-info">
+                    <h3>JavaScript</h3>
+                    <span>60%</span>
+                </div>
+
+                <div class="progress">
+                    <span style="--level:60%"></span>
+                </div>
+
             </div>
 
         </div>
@@ -148,44 +231,220 @@
     </section>
 
 
-    <!-- Projects Section -->
+    <!-- PROJECTS SECTION -->
+
     <section id="projects">
 
         <h1 class="heading">My Projects</h1>
 
+        <!-- PROJECT FILTERS -->
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active"
+                onclick="filterProjects('all', this)">
+                All
+            </button>
+
+            <button class="filter-btn"
+                onclick="filterProjects('cpp', this)">
+                C++
+            </button>
+
+            <button class="filter-btn"
+                onclick="filterProjects('web', this)">
+                Web Development
+            </button>
+
+            <button class="filter-btn"
+                onclick="filterProjects('other', this)">
+                Other
+            </button>
+
+        </div>
+
+
+        <div class="project-container">
+
+
+            <!-- PROJECT 1 -->
+
+            <div class="project-card" data-category="cpp">
+
+                <img src="images/fighting-game.jpg"
+                    alt="2D Fighting Game">
+
+                <div class="project-info">
+
+                    <h2>2D Fighting Game</h2>
+
+                    <p>
+                        A two-player arcade fighting game
+                        developed using C++ and SFML.
+                        Includes animations, screen shake
+                        and particle effects.
+                    </p>
+
+                    <div class="tags">
+                        <span>C++</span>
+                        <span>SFML</span>
+                        <span>Game Development</span>
+                    </div>
+
+                    <a href="#" class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card" data-category="other">
+
+                <img src="images/warehouse-robot.jpg"
+                    alt="Warehouse Robot">
+
+                <div class="project-info">
+
+                    <h2>Warehouse Robot</h2>
+
+                    <p>
+                        A robot navigation system using graph
+                        algorithms such as BFS, DFS,
+                        Dijkstra and A* search.
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>DSA</span>
+                        <span>Algorithms</span>
+                    </div>
+
+                    <a href="#" class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="project-card" data-category="web">
+
+                <img src="images/portfolio.jpg"
+                    alt="Personal Portfolio">
+
+                <div class="project-info">
+
+                    <h2>Personal Portfolio</h2>
+
+                    <p>
+                        A responsive personal portfolio website
+                        showcasing my education, technical
+                        skills and projects.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#" class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 4 -->
+
+            <div class="project-card" data-category="web">
+
+                <img src="images/ecommerce.jpg"
+                    alt="Shoe E-commerce Website">
+
+                <div class="project-info">
+
+                    <h2>Shoe E-commerce Website</h2>
+
+                    <p>
+                        A multi-page shoe shopping website
+                        featuring product listings, login,
+                        shopping cart and customer activities.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#" class="project-btn">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ACHIEVEMENTS SECTION -->
+
+    <section id="achievements">
+
+        <h1 class="heading">Achievements & Activities</h1>
+
         <div class="card-container">
 
             <div class="card">
-                <h2>2D Fighting Game</h2>
+
+                <h2>Programming</h2>
+
                 <p>
-                    A 2D arcade fighting game developed
-                    using C++ and SFML. It is two players game.
+                    Continuously improving programming
+                    skills through C, C++, Python
+                    and problem-solving.
                 </p>
+
             </div>
 
-            <div class="card">
-                <h2>Warehouse Robot</h2>
-                <p>
-                    A robot navigation project using
-                    graph algorithms and data structures. 
-                
-                </p>
-            </div>
 
             <div class="card">
-                <h2>Personal Portfolio</h2>
+
+                <h2>Project Development</h2>
+
                 <p>
-                    A personal portfolio website developed
-                    using HTML and CSS. 
+                    Building practical software projects
+                    involving web development, game
+                    development and data structures.
                 </p>
+
             </div>
+
+
             <div class="card">
-                <h2>A multiple pages E-commerce website</h2>
+
+                <h2>Continuous Learning</h2>
+
                 <p>
-                    This is a shoe E-commerce website. Where, Customers
-                    can buy, add to cart to their shoes. The shopkeeper record 
-                    the activities of the customers.
-                   </p>
+                    Exploring new technologies,
+                    cybersecurity, artificial intelligence
+                    and software engineering.
+                </p>
+
             </div>
 
         </div>
@@ -193,38 +452,91 @@
     </section>
 
 
-    <!-- Contact Section -->
+    <!-- CONTACT SECTION -->
+
     <section id="contact">
 
         <h1 class="heading">Contact Me</h1>
 
-        <div class="contact-content">
+        <div class="contact-container">
 
-            <p>Email: adityatharu222@gmail.com</p>
 
-            <p>Phone: +977-9814284119</p>
+            <div class="contact-details">
 
-            <p>Location: Nepal</p>
+                <h2>Let's Connect!</h2>
 
-            <p>
-                GitHub:
-                <a href="https://github.com/" target="_blank"
-                   rel="noopener noreferrer">Visit GitHub</a>
-            </p>
+                <p>
+                    Have a project or collaboration idea?
+                    Feel free to contact me.
+                </p>
+
+                <p>Email: adityath222@gmail.com</p>
+
+                <p>Location: Nepal</p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/"
+                        target="_blank">Visit Profile</a>
+                </p>
+
+            </div>
+
+
+            <form class="contact-form"
+                action="mailto:adityath222@gmail.com"
+                method="post"
+                enctype="text/plain">
+
+                <input type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required>
+
+                <input type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required>
+
+                <textarea name="message"
+                    placeholder="Your Message"
+                    rows="6"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
 
         </div>
 
     </section>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
+
     <footer>
 
-        <p>© 2026 Aditya Parihat Tharu | Personal Portfolio</p>
+        <p>
+            © 2026 Aditya Parihat Tharu |
+            Personal Portfolio
+        </p>
 
         <a href="#home">Back to Top ↑</a>
 
     </footer>
 
+
+    <!-- BACK TO TOP BUTTON -->
+
+    <a href="#home" class="top-button">↑</a>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
 </body>
+
 </html>
